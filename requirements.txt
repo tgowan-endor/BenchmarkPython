@@ -85,7 +85,7 @@ sortedcontainers==2.4.0
 soupsieve==2.7
 SQLAlchemy==2.0.40
 stevedore==5.4.1
-structlog==24.4.0
+structlog==25.4.0
 tld==0.13
 tomli==2.2.1
 tornado==6.4.2
